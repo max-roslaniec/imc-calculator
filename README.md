@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./preview.png" alt="IMC Calculator Preview" width="600" />
-
 # ⚖️ Calculadora de IMC
 
 ### Projeto desenvolvido durante o curso de **ReactJS** na [EBAC](https://ebaconline.com.br/)
@@ -121,7 +119,7 @@ Durante o desenvolvimento deste projeto foram praticados:
 
 ## 👨‍💻 Autor
 
-Desenvolvido com ❤️ como exercício do **Módulo de ReactJS** da EBAC.
+Desenvolvido por Max Roslaniec, como exercício do **Módulo de ReactJS** da EBAC.
 
 ---
 
