@@ -1,70 +1,130 @@
-# Getting Started with Create React App
+<div align="center">
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<img src="./preview.png" alt="IMC Calculator Preview" width="600" />
 
-## Available Scripts
+# ⚖️ Calculadora de IMC
 
-In the project directory, you can run:
+### Projeto desenvolvido durante o curso de **ReactJS** na [EBAC](https://ebaconline.com.br/)
 
-### `npm start`
+[![React](https://img.shields.io/badge/React-18+-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+[![CSS3](https://img.shields.io/badge/CSS3-Glassmorphism-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](./LICENSE)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+</div>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📋 Sobre o Projeto
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+A **Calculadora de IMC** é uma aplicação web que permite ao usuário calcular seu **Índice de Massa Corporal (IMC)** de forma rápida e intuitiva. O usuário insere sua altura e peso, e o app retorna o valor calculado junto com a classificação de acordo com a tabela oficial da OMS.
 
-### `npm run build`
+> **IMC = Peso (kg) ÷ Altura² (m)**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ✨ Funcionalidades
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- 📏 Entrada de **altura** (em metros)
+- 🏋️ Entrada de **peso** (em quilogramas)
+- 🧮 **Cálculo automático** do IMC
+- 🏷️ **Classificação** com badge colorido
+- 📊 **Tabela completa** das categorias de IMC com destaque da linha ativa
+- ✅ **Validação** de dados de entrada
+- 🎨 Design **dark glassmorphism** premium e responsivo
+- 💫 **Animações** de resultado com efeito pop-in
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📊 Tabela de Classificação (OMS)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| IMC | Classificação |
+|-----|--------------|
+| `< 18.5` | 🧊 Abaixo do Peso |
+| `18.5 – 24.9` | ✅ Peso Normal |
+| `25.0 – 29.9` | ⚠️ Sobrepeso |
+| `30.0 – 34.9` | 🔶 Obesidade Grau I |
+| `35.0 – 39.9` | 🔴 Obesidade Grau II |
+| `≥ 40.0` | 🆘 Obesidade Grau III |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🚀 Como Executar
 
-## Learn More
+### Pré-requisitos
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- [Node.js](https://nodejs.org/) v16+
+- [npm](https://www.npmjs.com/) ou [yarn](https://yarnpkg.com/)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Passo a Passo
 
-### Code Splitting
+```bash
+# 1. Clone o repositório
+git clone https://github.com/SEU_USUARIO/imc-calculator.git
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+# 2. Entre na pasta do projeto
+cd imc-calculator
 
-### Analyzing the Bundle Size
+# 3. Instale as dependências
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+# 4. Inicie o servidor de desenvolvimento
+npm start
+```
 
-### Making a Progressive Web App
+A aplicação será aberta automaticamente em [http://localhost:3000](http://localhost:3000).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🛠️ Tecnologias Utilizadas
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+| Tecnologia | Uso |
+|-----------|-----|
+| **React 18** | Framework principal |
+| **React Hooks** (`useState`) | Gerenciamento de estado |
+| **CSS3** | Estilização (glassmorphism, animações) |
+| **Google Fonts** (Inter) | Tipografia |
+| **JavaScript ES6+** | Lógica de cálculo e validação |
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📁 Estrutura do Projeto
 
-### `npm run build` fails to minify
+```
+imc-calculator/
+├── public/
+│   └── index.html
+├── src/
+│   ├── App.js          # Componente principal (formulário + cálculo + tabela)
+│   ├── App.css         # Estilos premium (glassmorphism, animações)
+│   └── index.js        # Entry point React
+├── preview.png         # Preview da aplicação
+└── README.md
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 📚 Aprendizados
+
+Durante o desenvolvimento deste projeto foram praticados:
+
+- ✔️ Criação e configuração de projeto React com `create-react-app`
+- ✔️ Uso de **Hooks** (`useState`) para controle de estado
+- ✔️ **Manipulação de formulários** de forma controlada em React
+- ✔️ **Validação** de dados no front-end
+- ✔️ Lógica de cálculo com **funções JavaScript puras**
+- ✔️ Renderização condicional de componentes
+- ✔️ **Tabelas dinâmicas** com destaque de linha baseado em estado
+- ✔️ Design responsivo com CSS avançado
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido com ❤️ como exercício do **Módulo de ReactJS** da EBAC.
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](./LICENSE) para mais detalhes.
